@@ -25,6 +25,9 @@ a background worker, but it can run the stateless parts.
 8. **Logs go to stdout**, because with DEBUG off Django prints nothing.
 9. **Online preview**: Vercel (web), Render (API), Supabase (PostgreSQL, through
    the IPv4 session pooler). The full system is demonstrated locally.
+10. **Vercel project root**: deploy `apps/web` as a standalone Next.js project.
+    Its `vercel.json` pins the framework to `nextjs`; the Vercel project's
+    Root Directory must also be `apps/web`. The API remains on Render.
 
 ## Consequences and limits
 
